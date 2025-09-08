@@ -23,7 +23,7 @@ export default defineConfig({
   forbidOnly: !!process.env.CI,
   /* Retry on CI only */
   //retries: process.env.CI ? 2 : 0,
-  retries: 2,  
+  retries: 1,  
   /* Opt out of parallel tests on CI. */
   workers: process.env.CI ? 1 : undefined,
   /* Reporter to use. See https://playwright.dev/docs/test-reporters */
@@ -37,11 +37,13 @@ export default defineConfig({
   //reporter: // 'html', // 'html' for HTML report, 'list' for console output
   //reporter: 'html', // 'html' for HTML report, 'list' for console output  //reporter: [['html', { open: 'never
   //'list' ,      // 'list' for console output **/
-  reporter: [['json', { outputFile: 'results.json' }]],
+  
+  /*reporter: [['json', { outputFile: 'results.json' }]],*/
 
-/*---------------------- below are custom report ----------------------------------------------------*/
+/*---------------------- below are custom report and want to enable multiple reports then use array [] ----------------------------------------------------*/
 
-  /* reporter: [
+   reporter: 
+  [
   // Playwright HTML report
     ['html', { open: 'never', outputFolder: 'playwright-report' }],
     // Console reporter (optional but handy)
@@ -52,7 +54,7 @@ export default defineConfig({
       detail: true,                     // include step details
       suiteTitle: false                 // keep original test titles
     }]
-  ], */
+  ], 
   
   // to generate allure report use command npx allure generate allure-results --clean -o allure-report
   // https://github.com/allure-framework/allure-js/tree/main/packages/allure-playwright for more details

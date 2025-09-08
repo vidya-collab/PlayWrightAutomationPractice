@@ -11,7 +11,7 @@
     "grepInvert": null,
     "maxFailures": 0,
     "metadata": {
-      "actualWorkers": 2
+      "actualWorkers": 4
     },
     "preserveOutput": "always",
     "reporter": [
@@ -31,9 +31,9 @@
       {
         "outputDir": "C:/Users/Vidya/PlaywrightAutomation/test-results",
         "repeatEach": 1,
-        "retries": 2,
+        "retries": 1,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 4
         },
         "id": "chromium",
         "name": "chromium",
@@ -47,9 +47,9 @@
       {
         "outputDir": "C:/Users/Vidya/PlaywrightAutomation/test-results",
         "repeatEach": 1,
-        "retries": 2,
+        "retries": 1,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 4
         },
         "id": "firefox",
         "name": "firefox",
@@ -63,9 +63,9 @@
       {
         "outputDir": "C:/Users/Vidya/PlaywrightAutomation/test-results",
         "repeatEach": 1,
-        "retries": 2,
+        "retries": 1,
         "metadata": {
-          "actualWorkers": 2
+          "actualWorkers": 4
         },
         "id": "webkit",
         "name": "webkit",
@@ -86,111 +86,450 @@
   },
   "suites": [
     {
-      "title": "Reporters.spec.js",
-      "file": "Reporters.spec.js",
+      "title": "LoginDemoBlaze.spec.js",
+      "file": "LoginDemoBlaze.spec.js",
       "column": 0,
       "line": 0,
-      "specs": [
+      "specs": [],
+      "suites": [
         {
-          "title": "has title",
-          "ok": true,
-          "tags": [],
-          "tests": [
+          "title": "DemoBlaze Login",
+          "file": "LoginDemoBlaze.spec.js",
+          "line": 6,
+          "column": 6,
+          "specs": [
             {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
+              "title": "should log in successfully with valid credentials",
+              "ok": true,
+              "tags": [],
+              "tests": [
                 {
-                  "workerIndex": 0,
-                  "parallelIndex": 0,
-                  "status": "passed",
-                  "duration": 5782,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2025-08-21T22:25:24.432Z",
+                  "timeout": 30000,
                   "annotations": [],
-                  "attachments": [
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
                     {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\Reporters-has-title-chromium\\video.webm"
-                    },
-                    {
-                      "name": "trace",
-                      "contentType": "application/zip",
-                      "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\Reporters-has-title-chromium\\trace.zip"
+                      "workerIndex": 0,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 12295,
+                      "errors": [],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-05T19:19:53.528Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-DemoBlaze-L-94b75-ully-with-valid-credentials-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-DemoBlaze-L-94b75-ully-with-valid-credentials-chromium\\trace.zip"
+                        }
+                      ]
                     }
-                  ]
+                  ],
+                  "status": "expected"
                 }
               ],
-              "status": "expected"
+              "id": "2e878b7383e4c391fd35-814c9375346a81270d81",
+              "file": "LoginDemoBlaze.spec.js",
+              "line": 7,
+              "column": 3
             }
-          ],
-          "id": "399bcd1299f62012f68d-ab734b4445b4229ad264",
-          "file": "Reporters.spec.js",
-          "line": 4,
-          "column": 5
+          ]
         },
         {
-          "title": "get started link",
-          "ok": true,
-          "tags": [],
-          "tests": [
+          "title": "Home page – add product to cart",
+          "file": "LoginDemoBlaze.spec.js",
+          "line": 23,
+          "column": 6,
+          "specs": [
             {
-              "timeout": 30000,
-              "annotations": [],
-              "expectedStatus": "passed",
-              "projectId": "chromium",
-              "projectName": "chromium",
-              "results": [
+              "title": "add a Laptop and verify it appears in cart",
+              "ok": false,
+              "tags": [],
+              "tests": [
                 {
-                  "workerIndex": 1,
-                  "parallelIndex": 1,
-                  "status": "passed",
-                  "duration": 5586,
-                  "errors": [],
-                  "stdout": [],
-                  "stderr": [],
-                  "retry": 0,
-                  "startTime": "2025-08-21T22:25:24.460Z",
+                  "timeout": 30000,
                   "annotations": [],
-                  "attachments": [
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
                     {
-                      "name": "video",
-                      "contentType": "video/webm",
-                      "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\Reporters-get-started-link-chromium\\video.webm"
+                      "workerIndex": 1,
+                      "parallelIndex": 1,
+                      "status": "timedOut",
+                      "duration": 37117,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Vidya\\PlaywrightAutomation\\pages\\Home.page.js",
+                            "column": 43,
+                            "line": 29
+                          },
+                          "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'Laptops', exact: true })\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\pages\\Home.page.js:29\n\n\u001b[0m \u001b[90m 27 |\u001b[39m\n \u001b[90m 28 |\u001b[39m   \u001b[36masync\u001b[39m filterByCategory(categoryName) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mcategoryItem(categoryName)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m   }\n \u001b[90m 31 |\u001b[39m\n \u001b[90m 32 |\u001b[39m   \u001b[36masync\u001b[39m openProduct(name) {\u001b[0m\n\u001b[2m    at Homepage.filterByCategory (C:\\Users\\Vidya\\PlaywrightAutomation\\pages\\Home.page.js:29:43)\u001b[22m\n\u001b[2m    at C:\\Users\\Vidya\\PlaywrightAutomation\\tests\\LoginDemoBlaze.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-05T19:19:53.511Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Home-page-–-17da7-d-verify-it-appears-in-cart-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Home-page-–-17da7-d-verify-it-appears-in-cart-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Home-page-–-17da7-d-verify-it-appears-in-cart-chromium\\trace.zip"
+                        }
+                      ]
                     },
                     {
-                      "name": "trace",
-                      "contentType": "application/zip",
-                      "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\Reporters-get-started-link-chromium\\trace.zip"
+                      "workerIndex": 5,
+                      "parallelIndex": 1,
+                      "status": "timedOut",
+                      "duration": 36380,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Vidya\\PlaywrightAutomation\\pages\\Home.page.js",
+                            "column": 43,
+                            "line": 29
+                          },
+                          "message": "Error: locator.click: Test timeout of 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByRole('link', { name: 'Laptops', exact: true })\u001b[22m\n\n\n\u001b[90m   at \u001b[39m..\\pages\\Home.page.js:29\n\n\u001b[0m \u001b[90m 27 |\u001b[39m\n \u001b[90m 28 |\u001b[39m   \u001b[36masync\u001b[39m filterByCategory(categoryName) {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 29 |\u001b[39m     \u001b[36mawait\u001b[39m \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mcategoryItem(categoryName)\u001b[33m.\u001b[39mclick()\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                                           \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 30 |\u001b[39m   }\n \u001b[90m 31 |\u001b[39m\n \u001b[90m 32 |\u001b[39m   \u001b[36masync\u001b[39m openProduct(name) {\u001b[0m\n\u001b[2m    at Homepage.filterByCategory (C:\\Users\\Vidya\\PlaywrightAutomation\\pages\\Home.page.js:29:43)\u001b[22m\n\u001b[2m    at C:\\Users\\Vidya\\PlaywrightAutomation\\tests\\LoginDemoBlaze.spec.js:27:16\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2025-09-05T19:20:38.071Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Home-page-–-17da7-d-verify-it-appears-in-cart-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Home-page-–-17da7-d-verify-it-appears-in-cart-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Home-page-–-17da7-d-verify-it-appears-in-cart-chromium-retry1\\trace.zip"
+                        }
+                      ]
                     }
-                  ]
+                  ],
+                  "status": "unexpected"
                 }
               ],
-              "status": "expected"
+              "id": "2e878b7383e4c391fd35-f39fa631a40700e0d26c",
+              "file": "LoginDemoBlaze.spec.js",
+              "line": 24,
+              "column": 3
             }
-          ],
-          "id": "399bcd1299f62012f68d-a3125183b9085db24845",
-          "file": "Reporters.spec.js",
-          "line": 11,
-          "column": 5
+          ]
+        },
+        {
+          "title": "Cart page – purchase flow",
+          "file": "LoginDemoBlaze.spec.js",
+          "line": 50,
+          "column": 6,
+          "specs": [
+            {
+              "title": "place order successfully from cart",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 2,
+                      "status": "timedOut",
+                      "duration": 35491,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Vidya\\PlaywrightAutomation\\pages\\Home.page.js",
+                            "column": 17,
+                            "line": 44
+                          },
+                          "message": "Error: page.waitForEvent: Test timeout of 30000ms exceeded.\n=========================== logs ===========================\nwaiting for event \"dialog\"\n============================================================\n\n\u001b[90m   at \u001b[39m..\\pages\\Home.page.js:44\n\n\u001b[0m \u001b[90m 42 |\u001b[39m     \u001b[90m// \"Add to cart\" triggers a browser alert\u001b[39m\n \u001b[90m 43 |\u001b[39m     \u001b[36mconst\u001b[39m [dialog] \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m.\u001b[39mall([\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 44 |\u001b[39m       \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForEvent(\u001b[32m'dialog'\u001b[39m)\u001b[33m,\u001b[39m\n \u001b[90m    |\u001b[39m                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 45 |\u001b[39m       \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maddToCartBtn\u001b[33m.\u001b[39mclick()\u001b[33m,\u001b[39m\n \u001b[90m 46 |\u001b[39m     ])\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39maccept()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at Homepage.addProductToCart (C:\\Users\\Vidya\\PlaywrightAutomation\\pages\\Home.page.js:44:17)\u001b[22m\n\u001b[2m    at ensureCartHasItem (C:\\Users\\Vidya\\PlaywrightAutomation\\tests\\LoginDemoBlaze.spec.js:46:3)\u001b[22m\n\u001b[2m    at C:\\Users\\Vidya\\PlaywrightAutomation\\tests\\LoginDemoBlaze.spec.js:54:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-05T19:19:53.582Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Cart-page-–-80ed2-rder-successfully-from-cart-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Cart-page-–-80ed2-rder-successfully-from-cart-chromium\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Cart-page-–-80ed2-rder-successfully-from-cart-chromium\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Cart-page-–-80ed2-rder-successfully-from-cart-chromium\\trace.zip"
+                        }
+                      ]
+                    },
+                    {
+                      "workerIndex": 6,
+                      "parallelIndex": 2,
+                      "status": "timedOut",
+                      "duration": 34658,
+                      "error": {
+                        "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m",
+                        "stack": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                      },
+                      "errors": [
+                        {
+                          "message": "\u001b[31mTest timeout of 30000ms exceeded.\u001b[39m"
+                        },
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Vidya\\PlaywrightAutomation\\pages\\Home.page.js",
+                            "column": 17,
+                            "line": 44
+                          },
+                          "message": "Error: page.waitForEvent: Test timeout of 30000ms exceeded.\n=========================== logs ===========================\nwaiting for event \"dialog\"\n============================================================\n\n\u001b[90m   at \u001b[39m..\\pages\\Home.page.js:44\n\n\u001b[0m \u001b[90m 42 |\u001b[39m     \u001b[90m// \"Add to cart\" triggers a browser alert\u001b[39m\n \u001b[90m 43 |\u001b[39m     \u001b[36mconst\u001b[39m [dialog] \u001b[33m=\u001b[39m \u001b[36mawait\u001b[39m \u001b[33mPromise\u001b[39m\u001b[33m.\u001b[39mall([\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 44 |\u001b[39m       \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39mpage\u001b[33m.\u001b[39mwaitForEvent(\u001b[32m'dialog'\u001b[39m)\u001b[33m,\u001b[39m\n \u001b[90m    |\u001b[39m                 \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 45 |\u001b[39m       \u001b[36mthis\u001b[39m\u001b[33m.\u001b[39maddToCartBtn\u001b[33m.\u001b[39mclick()\u001b[33m,\u001b[39m\n \u001b[90m 46 |\u001b[39m     ])\u001b[33m;\u001b[39m\n \u001b[90m 47 |\u001b[39m     \u001b[36mawait\u001b[39m dialog\u001b[33m.\u001b[39maccept()\u001b[33m;\u001b[39m\u001b[0m\n\u001b[2m    at Homepage.addProductToCart (C:\\Users\\Vidya\\PlaywrightAutomation\\pages\\Home.page.js:44:17)\u001b[22m\n\u001b[2m    at ensureCartHasItem (C:\\Users\\Vidya\\PlaywrightAutomation\\tests\\LoginDemoBlaze.spec.js:46:3)\u001b[22m\n\u001b[2m    at C:\\Users\\Vidya\\PlaywrightAutomation\\tests\\LoginDemoBlaze.spec.js:54:5\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2025-09-05T19:20:38.486Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Cart-page-–-80ed2-rder-successfully-from-cart-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Cart-page-–-80ed2-rder-successfully-from-cart-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "error-context",
+                          "contentType": "text/markdown",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Cart-page-–-80ed2-rder-successfully-from-cart-chromium-retry1\\error-context.md"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Cart-page-–-80ed2-rder-successfully-from-cart-chromium-retry1\\trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2e878b7383e4c391fd35-ae681b0e591bbec28515",
+              "file": "LoginDemoBlaze.spec.js",
+              "line": 51,
+              "column": 3
+            },
+            {
+              "title": "remove an item from the cart",
+              "ok": false,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 30000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "chromium",
+                  "projectName": "chromium",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 3,
+                      "status": "failed",
+                      "duration": 10366,
+                      "error": {
+                        "message": "ReferenceError: CartPage is not defined",
+                        "stack": "ReferenceError: CartPage is not defined\n    at C:\\Users\\Vidya\\PlaywrightAutomation\\tests\\LoginDemoBlaze.spec.js:76:18",
+                        "location": {
+                          "file": "C:\\Users\\Vidya\\PlaywrightAutomation\\tests\\LoginDemoBlaze.spec.js",
+                          "column": 18,
+                          "line": 76
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 74 |\u001b[39m\n \u001b[90m 75 |\u001b[39m   test(\u001b[32m'remove an item from the cart'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 76 |\u001b[39m     \u001b[36mconst\u001b[39m cart \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mCartPage\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 77 |\u001b[39m     \u001b[36mawait\u001b[39m ensureCartHasItem(page)\u001b[33m;\u001b[39m\n \u001b[90m 78 |\u001b[39m     \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mwaitForLoaded()\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Vidya\\PlaywrightAutomation\\tests\\LoginDemoBlaze.spec.js",
+                            "column": 18,
+                            "line": 76
+                          },
+                          "message": "ReferenceError: CartPage is not defined\n\n\u001b[0m \u001b[90m 74 |\u001b[39m\n \u001b[90m 75 |\u001b[39m   test(\u001b[32m'remove an item from the cart'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 76 |\u001b[39m     \u001b[36mconst\u001b[39m cart \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mCartPage\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 77 |\u001b[39m     \u001b[36mawait\u001b[39m ensureCartHasItem(page)\u001b[33m;\u001b[39m\n \u001b[90m 78 |\u001b[39m     \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mwaitForLoaded()\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Vidya\\PlaywrightAutomation\\tests\\LoginDemoBlaze.spec.js:76:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2025-09-05T19:19:53.505Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Cart-page-–-b68ed-emove-an-item-from-the-cart-chromium\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Cart-page-–-b68ed-emove-an-item-from-the-cart-chromium\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Cart-page-–-b68ed-emove-an-item-from-the-cart-chromium\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Vidya\\PlaywrightAutomation\\tests\\LoginDemoBlaze.spec.js",
+                        "column": 18,
+                        "line": 76
+                      }
+                    },
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 0,
+                      "status": "failed",
+                      "duration": 1784,
+                      "error": {
+                        "message": "ReferenceError: CartPage is not defined",
+                        "stack": "ReferenceError: CartPage is not defined\n    at C:\\Users\\Vidya\\PlaywrightAutomation\\tests\\LoginDemoBlaze.spec.js:76:18",
+                        "location": {
+                          "file": "C:\\Users\\Vidya\\PlaywrightAutomation\\tests\\LoginDemoBlaze.spec.js",
+                          "column": 18,
+                          "line": 76
+                        },
+                        "snippet": "\u001b[0m \u001b[90m 74 |\u001b[39m\n \u001b[90m 75 |\u001b[39m   test(\u001b[32m'remove an item from the cart'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 76 |\u001b[39m     \u001b[36mconst\u001b[39m cart \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mCartPage\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 77 |\u001b[39m     \u001b[36mawait\u001b[39m ensureCartHasItem(page)\u001b[33m;\u001b[39m\n \u001b[90m 78 |\u001b[39m     \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mwaitForLoaded()\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m\u001b[0m"
+                      },
+                      "errors": [
+                        {
+                          "location": {
+                            "file": "C:\\Users\\Vidya\\PlaywrightAutomation\\tests\\LoginDemoBlaze.spec.js",
+                            "column": 18,
+                            "line": 76
+                          },
+                          "message": "ReferenceError: CartPage is not defined\n\n\u001b[0m \u001b[90m 74 |\u001b[39m\n \u001b[90m 75 |\u001b[39m   test(\u001b[32m'remove an item from the cart'\u001b[39m\u001b[33m,\u001b[39m \u001b[36masync\u001b[39m ({ page }) \u001b[33m=>\u001b[39m {\n\u001b[31m\u001b[1m>\u001b[22m\u001b[39m\u001b[90m 76 |\u001b[39m     \u001b[36mconst\u001b[39m cart \u001b[33m=\u001b[39m \u001b[36mnew\u001b[39m \u001b[33mCartPage\u001b[39m(page)\u001b[33m;\u001b[39m\n \u001b[90m    |\u001b[39m                  \u001b[31m\u001b[1m^\u001b[22m\u001b[39m\n \u001b[90m 77 |\u001b[39m     \u001b[36mawait\u001b[39m ensureCartHasItem(page)\u001b[33m;\u001b[39m\n \u001b[90m 78 |\u001b[39m     \u001b[36mawait\u001b[39m cart\u001b[33m.\u001b[39mwaitForLoaded()\u001b[33m;\u001b[39m\n \u001b[90m 79 |\u001b[39m\u001b[0m\n\u001b[2m    at C:\\Users\\Vidya\\PlaywrightAutomation\\tests\\LoginDemoBlaze.spec.js:76:18\u001b[22m"
+                        }
+                      ],
+                      "stdout": [],
+                      "stderr": [],
+                      "retry": 1,
+                      "startTime": "2025-09-05T19:20:31.982Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "screenshot",
+                          "contentType": "image/png",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Cart-page-–-b68ed-emove-an-item-from-the-cart-chromium-retry1\\test-failed-1.png"
+                        },
+                        {
+                          "name": "video",
+                          "contentType": "video/webm",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Cart-page-–-b68ed-emove-an-item-from-the-cart-chromium-retry1\\video.webm"
+                        },
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "C:\\Users\\Vidya\\PlaywrightAutomation\\test-results\\LoginDemoBlaze-Cart-page-–-b68ed-emove-an-item-from-the-cart-chromium-retry1\\trace.zip"
+                        }
+                      ],
+                      "errorLocation": {
+                        "file": "C:\\Users\\Vidya\\PlaywrightAutomation\\tests\\LoginDemoBlaze.spec.js",
+                        "column": 18,
+                        "line": 76
+                      }
+                    }
+                  ],
+                  "status": "unexpected"
+                }
+              ],
+              "id": "2e878b7383e4c391fd35-45eac4259a7434a701b6",
+              "file": "LoginDemoBlaze.spec.js",
+              "line": 75,
+              "column": 3
+            }
+          ]
         }
       ]
     }
   ],
   "errors": [],
   "stats": {
-    "startTime": "2025-08-21T22:25:21.947Z",
-    "duration": 9350.898000000001,
-    "expected": 2,
+    "startTime": "2025-09-05T19:19:49.057Z",
+    "duration": 86874.935,
+    "expected": 1,
     "skipped": 0,
-    "unexpected": 0,
+    "unexpected": 3,
     "flaky": 0
   }
 }
