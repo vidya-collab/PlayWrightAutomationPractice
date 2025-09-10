@@ -1,0 +1,29 @@
+[
+  {
+    "name": "standard user success",
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "expectError": false
+  },
+  {
+    "name": "locked out error shown",
+    "username": "locked_out_user",
+    "password": "secret_sauce",
+    "expectError": true,
+    "errorContains": "Sorry, this user has been locked out"
+  },
+  {
+    "name": "invalid password error shown",
+    "username": "standard_user",
+    "password": "wrong_pass",
+    "expectError": true,
+    "errorContains": "Username and password do not match"
+  },
+  {
+    "name": "empty creds required message",
+    "username": "",
+    "password": "",
+    "expectError": true,
+    "errorContains": "Username is required"
+  }
+]
